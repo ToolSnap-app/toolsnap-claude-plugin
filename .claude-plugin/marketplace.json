@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0",
+  "name": "toolsnap-marketplace",
+  "owner": "icosaedro-git",
+  "description": "Official ToolSnap MCP plugin marketplace.",
+  "plugins": [
+    {
+      "name": "toolsnap",
+      "source": "."
+    }
+  ]
+}

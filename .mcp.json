@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "toolsnap": {
+      "type": "http",
+      "url": "https://mcp.toolsnap.app/mcp"
+    }
+  }
+}
