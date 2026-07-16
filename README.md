@@ -7,7 +7,7 @@ querying, SEO metadata, feeds/sitemaps, link checking, and more.
 ## Install
 
 ```
-/plugin marketplace add icosaedro-git/toolsnap-claude-plugin
+/plugin marketplace add ToolSnap-app/toolsnap-claude-plugin
 /plugin install toolsnap
 ```
 
