@@ -3,8 +3,8 @@
 # and vendors it here. Run before releasing a new plugin version.
 set -euo pipefail
 
-SRC_URL="https://raw.githubusercontent.com/icosaedro-git/toolsnap-mcp/main/skills/toolsnap/SKILL.md"
+SRC_URL="https://raw.githubusercontent.com/ToolSnap-app/toolsnap-mcp/main/skills/toolsnap/SKILL.md"
 DEST="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/skills/toolsnap/SKILL.md"
 
 curl -fsSL "$SRC_URL" -o "$DEST"
-echo "Synced skills/toolsnap/SKILL.md from icosaedro-git/toolsnap-mcp@main"
+echo "Synced skills/toolsnap/SKILL.md from ToolSnap-app/toolsnap-mcp@main"
