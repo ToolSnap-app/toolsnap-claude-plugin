@@ -1,12 +1,12 @@
 {
   "name": "toolsnap",
-  "description": "Connects Claude Code to the ToolSnap MCP server (38 deterministic web/data microtools, 35 free — fetch_extract, PDF/CSV/JSON, SEO metadata, feeds, and more) and adds the toolsnap skill so Claude knows when to reach for it.",
-  "version": "1.0.0",
+  "description": "Connects Claude Code to the ToolSnap MCP server (50 web/data microtools, 36 free: fetch_extract, PDF/CSV/JSON, SEO metadata, feeds, and more) and adds the toolsnap skill so Claude knows when to reach for it.",
+  "version": "1.1.0",
   "author": {
     "name": "Icosaedro.one",
     "url": "https://mcp.toolsnap.app"
   },
-  "repository": "https://github.com/icosaedro-git/toolsnap-claude-plugin",
+  "repository": "https://github.com/ToolSnap-app/toolsnap-claude-plugin",
   "homepage": "https://mcp.toolsnap.app",
   "license": "MIT",
   "keywords": ["mcp", "web-extraction", "seo", "pdf", "csv", "x402"]
