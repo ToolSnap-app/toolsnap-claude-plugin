@@ -60,6 +60,15 @@ the AI document tools are charged only to a balance. See
 [mcp.toolsnap.app/docs](https://mcp.toolsnap.app/docs) for both paths, and call the free
 `pricing` tool for current prices. The 36 free tools need neither.
 
+## Updating the plugin
+
+The skill tells you when a newer version exists and asks before changing anything. To update:
+
+```
+claude plugin marketplace update toolsnap-marketplace
+claude plugin update toolsnap@toolsnap-marketplace
+```
+
 ## Updating the vendored skill
 
 ```
