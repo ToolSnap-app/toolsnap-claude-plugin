@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "toolsnap": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "toolsnap@0.4.0"
+      ]
+    }
+  }
+}
