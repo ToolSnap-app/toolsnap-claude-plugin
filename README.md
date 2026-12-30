@@ -29,7 +29,7 @@ through `tool_catalog` and `use_tool`.
 ## Files on your machine: `toolsnap-local`
 
 The `toolsnap` plugin connects to a remote server, which cannot see your disk. To work with
-local PDFs, scans, CSVs and folders of documents, install `toolsnap-local` **instead**:
+local PDFs, scans, Word and Excel files, CSVs and folders of documents, install `toolsnap-local` **instead**:
 
 ```
 /plugin marketplace add ToolSnap-app/toolsnap-claude-plugin
@@ -49,7 +49,7 @@ server, so you do not need the `toolsnap` plugin too. If you have it, uninstall 
 To read scanned PDFs, download the OCR engine once (about 47 MB, 13 MB kept):
 
 ```bash
-npx -y toolsnap@0.4.0 ocr install
+npx -y toolsnap@0.5.0 ocr install
 ```
 
 **What leaves your machine.** Online is the default: an agent that can read local files and also
@@ -59,7 +59,7 @@ sensitive data, do not use this plugin: add the companion by hand with `--offlin
 network connection of any kind.
 
 ```bash
-claude mcp add toolsnap -- npx -y toolsnap@0.4.0 --offline
+claude mcp add toolsnap -- npx -y toolsnap@0.5.0 --offline
 ```
 
 Folders, limits and other options:
